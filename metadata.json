@@ -1,0 +1,7 @@
+{
+  "name": "Gestor Autónomo Artista/Docente",
+  "description": "Una aplicación web para ayudar a los autónomos artistas y docentes en España a gestionar sus facturas, calcular sus impuestos trimestrales (IVA e IRPF) y entender sus obligaciones fiscales a través de guías y alertas inteligentes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
